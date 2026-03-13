@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AVANT | Precision & Elegance</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            gold: '#D4AF37',
+                            dark: '#0A0A0A',
+                            accent: '#1A1A1A'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-brand-dark text-white antialiased overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full z-50 bg-black/50 backdrop-blur-lg border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-serif tracking-widest text-brand-gold">AVANT</div>
+            <div class="hidden md:flex space-x-8 text-sm tracking-widest uppercase">
+                <a href="#heritage" class="hover:text-brand-gold transition-colors">Heritage</a>
+                <a href="#collection" class="hover:text-brand-gold transition-colors">Collection</a>
+                <a href="#craftsmanship" class="hover:text-brand-gold transition-colors">Craftsmanship</a>
+            </div>
+            <button class="px-6 py-2 border border-brand-gold text-brand-gold text-xs uppercase tracking-widest hover:bg-brand-gold hover:text-black transition-all">
+                Pre-Order
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img id="hero-img" src="hero.png" 
+                 alt="Hero" class="w-full h-full object-cover scale-110 motion-safe:animate-slow-zoom">
+            <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/20 to-transparent"></div>
+        </div>
+        
+        <div class="relative z-10 text-center px-4 max-w-4xl">
+            <span class="inline-block text-brand-gold text-xs tracking-[0.5em] uppercase mb-6 slide-up opacity-0">Edition 01</span>
+            <h1 class="text-6xl md:text-8xl font-serif mb-8 slide-up opacity-0" style="animation-delay: 0.2s">Timeless <br> <span class="text-brand-gold italic">Precision</span></h1>
+            <p class="text-lg md:text-xl text-white/60 mb-10 max-w-xl mx-auto slide-up opacity-0" style="animation-delay: 0.4s">
+                The intersection of artisanal horology and modern engineering. Designed for those who appreciate the silence of perfection.
+            </p>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-6 slide-up opacity-0" style="animation-delay: 0.6s">
+                <a href="#collection" class="group relative px-10 py-4 bg-brand-gold text-black font-semibold overflow-hidden">
+                    <span class="relative z-10">Explore the Collection</span>
+                    <div class="absolute inset-0 bg-white translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
+                </a>
+            </div>
+        </div>
+
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-10 animate-bounce">
+            <div class="w-px h-12 bg-gradient-to-b from-white/40 to-transparent"></div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="heritage" class="py-32 px-6 bg-brand-dark">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-20">
+                <div class="reveal">
+                    <span class="text-brand-gold text-3xl font-serif mb-6 block">01.</span>
+                    <h3 class="text-xl font-semibold mb-4 uppercase tracking-widest">Swiss Internal</h3>
+                    <p class="text-white/50 leading-relaxed">
+                        Every AVANT timepiece is powered by a custom-calibrated Swiss movement, ensuring unmatched accuracy within 1.5 seconds per year.
+                    </p>
+                </div>
+                <div class="reveal" style="transition-delay: 0.2s">
+                    <span class="text-brand-gold text-3xl font-serif mb-6 block">02.</span>
+                    <h3 class="text-xl font-semibold mb-4 uppercase tracking-widest">Obsidian Glass</h3>
+                    <p class="text-white/50 leading-relaxed">
+                        Our dual-dome sapphire crystal features five layers of anti-reflective coating, providing crystal-clear visibility in any light condition.
+                    </p>
+                </div>
+                <div class="reveal" style="transition-delay: 0.4s">
+                    <span class="text-brand-gold text-3xl font-serif mb-6 block">03.</span>
+                    <h3 class="text-xl font-semibold mb-4 uppercase tracking-widest">Carbon Alloy</h3>
+                    <p class="text-white/50 leading-relaxed">
+                        Using Grade 5 Titanium mixed with aerospace carbon, the AVANT case is 40% lighter than steel yet twice as durable.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visual Showcase -->
+    <section id="craftsmanship" class="relative py-40 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center gap-20">
+            <div class="flex-1 reveal-left">
+                <h2 class="text-4xl md:text-5xl font-serif mb-8 italic">The Art of <br> <span class="text-brand-gold not-italic">Silence.</span></h2>
+                <p class="text-white/60 text-lg mb-8 leading-relaxed">
+                    We believe true luxury shouldn't shout. It should whisper. Our master watchmakers spend over 400 hours on each individual piece, hand-polishing every screw and gear to a mirror finish.
+                </p>
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-4">
+                        <div class="w-12 h-px bg-brand-gold"></div>
+                        <span class="text-xs uppercase tracking-[.3em]">Hand-assembled in Geneva</span>
+                    </li>
+                    <li class="flex items-center gap-4">
+                        <div class="w-12 h-px bg-brand-gold"></div>
+                        <span class="text-xs uppercase tracking-[.3em]">Numbered Limited Editions</span>
+                    </li>
+                    <li class="flex items-center gap-4">
+                        <div class="w-12 h-px bg-brand-gold"></div>
+                        <span class="text-xs uppercase tracking-[.3em]">Lifetime Guarantee</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="flex-1 relative reveal-right">
+                <div class="aspect-square bg-brand-accent rounded-sm overflow-hidden border border-white/10 glass-card">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-brand-gold/10 to-transparent"></div>
+                    <img src="hero.png" alt="Detail" class="w-full h-full object-cover mix-blend-luminosity hover:mix-blend-normal transition-all duration-700">
+                </div>
+                <div class="absolute -bottom-10 -left-10 w-48 h-48 bg-brand-gold/5 blur-3xl rounded-full"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-20 px-6 border-t border-white/5">
+        <div class="max-w-7xl mx-auto text-center">
+            <div class="text-4xl font-serif tracking-[.5em] text-white/20 mb-12">AVANT</div>
+            <div class="flex justify-center gap-12 mb-12 text-xs uppercase tracking-widest text-white/40">
+                <a href="#" class="hover:text-brand-gold transition-all">Instagram</a>
+                <a href="#" class="hover:text-brand-gold transition-all">Journal</a>
+                <a href="#" class="hover:text-brand-gold transition-all">Contact</a>
+            </div>
+            <p class="text-[10px] text-white/20 uppercase tracking-[.5em]">&copy; 2026 Avant Horlogerie. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
